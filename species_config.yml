@@ -16,7 +16,7 @@
 
 "Graylag Goose":
   local_name: Greylag Goose
-  min_count: {jan: 100, feb: 100, mar: 100, apr: 100, may: 100, jun: 100, jul: 50, aug: 150, sep: 200, oct: 250, nov: 200, dec: 100}
+  min_count: {jan: 100, feb: 100, mar: 100, apr: 100, may: 100, jun: 100, jul: 50, aug: 150, sep: 200, oct: 250, nov: 200, dec: 50}
 
 "Lesser White-fronted Goose":
   rarity: high
@@ -30,7 +30,7 @@
   rarity: high
 
 "Pink-footed Goose":
-  min_count: {jan: 200, feb: 200, mar: 150, apr: 100, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 300, nov: 300, dec: 200}
+  min_count: {jan: 100, feb: 200, mar: 150, apr: 100, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 300, nov: 300, dec: 100}
 
 "Brant":
   local_name: Brent Goose
@@ -47,7 +47,7 @@
   min_count: 5
 
 "Mute Swan":
-  min_count: {jan: 25, feb: 25, mar: 20, apr: 25, may: 25, jun: 35, jul: 30, aug: 30, sep: 50, oct: 50, nov: 25, dec: 25}
+  min_count: {jan: 20, feb: 25, mar: 20, apr: 25, may: 25, jun: 35, jul: 30, aug: 30, sep: 50, oct: 50, nov: 25, dec: 20}
 
 "Whooper Swan":
   min_count: 1
@@ -79,7 +79,7 @@
   rarity: high
 
 "Mallard":
-  min_count: {jan: 50, feb: 40, mar: 40, apr: 40, may: 40, jun: 50, jul: 50, aug: 75, sep: 75, oct: 75, nov: 75, dec: 75}
+  min_count: {jan: 50, feb: 40, mar: 40, apr: 40, may: 40, jun: 50, jul: 50, aug: 75, sep: 75, oct: 75, nov: 75, dec: 50}
 
 "Northern Pintail":
   local_name: Pintail
@@ -87,7 +87,7 @@
 
 "Green-winged Teal":
   local_name: Teal
-  min_count: {jan: 40, feb: 30, mar: 25, apr: 25, may: 25, jun: 25, jul: 20, aug: 25, sep: 75, oct: 75, nov: 40, dec: 40}
+  min_count: {jan: 25, feb: 25, mar: 25, apr: 25, may: 25, jun: 25, jul: 20, aug: 25, sep: 75, oct: 75, nov: 40, dec: 25}
 
 "Red-crested Pochard":
   rarity: high
@@ -100,7 +100,7 @@
   rarity: medium
 
 "Tufted Duck":
-  min_count: {jan: 15, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 10, aug: 10, sep: 10, oct: 15, nov: 10, dec: 15}
+  min_count: {jan: 15, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 10, aug: 10, sep: 10, oct: 15, nov: 10, dec: 10}
 
 "Greater Scaup":
   local_name: Scaup
@@ -111,16 +111,16 @@
 
 "Common Eider":
   local_name: Eider
-  min_count: {jan: 250, feb: 200, mar: 200, apr: 200, may: 200, jun: 250, jul: 250, aug: 250, sep: 250, oct: 250, nov: 250, dec: 250}
+  min_count: {jan: 100, feb: 200, mar: 200, apr: 200, may: 200, jun: 250, jul: 250, aug: 250, sep: 250, oct: 250, nov: 250, dec: 100}
 
 "Surf Scoter":
   rarity: high
 
 "Velvet Scoter":
-  min_count: {jan: 10, feb: 10, mar: 25, apr: 50, may: 50, jun: 75, jul: 75, aug: 100, sep: 100, oct: 50, nov: 10, dec: 10}
+  min_count: {jan: 2, feb: 10, mar: 25, apr: 50, may: 50, jun: 75, jul: 75, aug: 100, sep: 100, oct: 50, nov: 10, dec: 1}
 
 "Common Scoter":
-  min_count: {jan: 10, feb: 10, mar: 15, apr: 15, may: 10, jun: 20, jul: 20, aug: 20, sep: 10, oct: 10, nov: 10, dec: 10}
+  min_count: {jan: 1, feb: 10, mar: 15, apr: 15, may: 10, jun: 20, jul: 20, aug: 20, sep: 10, oct: 10, nov: 10, dec: 1}
 
 "White-winged Scoter":
   rarity: high
@@ -129,21 +129,21 @@
   rarity: high
 
 "Long-tailed Duck":
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 5, dec: 10}
+  min_count: {jan: 5, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 5, dec: 5}
 
 "Common Goldeneye":
   local_name: Goldeneye
-  min_count: {jan: 20, feb: 15, mar: 10, apr: 5, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 5, dec: 20}
+  min_count: {jan: 10, feb: 10, mar: 10, apr: 5, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 1, nov: 5, dec: 10}
 
 "Smew":
   rarity: high
 
 "Common Merganser":
   local_name: Goosander
-  min_count: {jan: 15, feb: 10, mar: 10, apr: 10, may: 10, jun: 20, jul: 40, aug: 50, sep: 25, oct: 20, nov: 10, dec: 10}
+  min_count: {jan: 5, feb: 10, mar: 10, apr: 10, may: 10, jun: 20, jul: 40, aug: 50, sep: 25, oct: 20, nov: 10, dec: 5}
 
 "Red-breasted Merganser":
-  min_count: {jan: 20, feb: 15, mar: 10, apr: 10, may: 10, jun: 5, jul: 10, aug: 10, sep: 10, oct: 20, nov: 15, dec: 15}
+  min_count: {jan: 10, feb: 15, mar: 10, apr: 10, may: 10, jun: 5, jul: 10, aug: 10, sep: 10, oct: 20, nov: 15, dec: 10}
 
 "Willow Ptarmigan":
   local_name: Red Grouse
@@ -216,7 +216,7 @@
 
 "Eurasian Oystercatcher":
   local_name: Oystercatcher
-  min_count: {jan: 150, feb: 150, mar: 200, apr: 150, may: 200, jun: 200, jul: 150, aug: 200, sep: 250, oct: 250, nov: 150, dec: 150}
+  min_count: {jan: 100, feb: 150, mar: 200, apr: 150, may: 200, jun: 200, jul: 150, aug: 200, sep: 250, oct: 250, nov: 150, dec: 100}
 
 "Black-bellied Plover":
   local_name: Grey Plover
@@ -224,11 +224,11 @@
 
 "European Golden-Plover":
   local_name: Golden Plover
-  min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 5, jun: 1, jul: 1, aug: 1, sep: 1, oct: 10, nov: 20, dec: 10}
+  min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 5, jun: 1, jul: 1, aug: 1, sep: 1, oct: 10, nov: 20, dec: 1}
 
 "Common Ringed Plover":
   local_name: Ringed Plover
-  min_count: {jan: 15, feb: 15, mar: 20, apr: 15, may: 15, jun: 15, jul: 10, aug: 25, sep: 25, oct: 20, nov: 15, dec: 15}
+  min_count: {jan: 10, feb: 15, mar: 20, apr: 15, may: 15, jun: 15, jul: 10, aug: 25, sep: 25, oct: 20, nov: 15, dec: 10}
 
 "Northern Lapwing":
   local_name: Lapwing
@@ -236,10 +236,10 @@
 
 "Eurasian Curlew":
   local_name: Curlew
-  min_count: {jan: 50, feb: 50, mar: 50, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 75, oct: 75, nov: 30, dec: 30}
+  min_count: {jan: 50, feb: 50, mar: 50, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 75, oct: 75, nov: 30, dec: 25}
 
 "Bar-tailed Godwit":
-  min_count: {jan: 50, feb: 50, mar: 40, apr: 40, may: 25, jun: 25, jul: 25, aug: 25, sep: 100, oct: 100, nov: 40, dec: 40}
+  min_count: {jan: 50, feb: 50, mar: 40, apr: 40, may: 25, jun: 25, jul: 25, aug: 25, sep: 100, oct: 100, nov: 40, dec: 25}
 
 "Black-tailed Godwit":
   min_count: {jan: 1, feb: 1, mar: 1, apr: 1, may: 1, jun: 1, jul: 1, aug: 1, sep: 2, oct: 1, nov: 1, dec: 1}
@@ -270,7 +270,7 @@
 
 "Common Redshank":
   local_name: Redshank
-  min_count: {jan: 50, feb: 50, mar: 75, apr: 100, may: 100, jun: 100, jul: 100, aug: 100, sep: 125, oct: 100, nov: 75, dec: 75}
+  min_count: {jan: 50, feb: 50, mar: 75, apr: 100, may: 100, jun: 100, jul: 100, aug: 100, sep: 125, oct: 100, nov: 75, dec: 50}
 
 "Spotted Redshank":
   rarity: high
@@ -281,11 +281,11 @@
 
 "Ruddy Turnstone":
   local_name: Turnstone
-  min_count: {jan: 20, feb: 20, mar: 25, apr: 30, may: 30, jun: 30, jul: 25, aug: 30, sep: 25, oct: 25, nov: 20, dec: 20}
+  min_count: {jan: 20, feb: 20, mar: 25, apr: 30, may: 30, jun: 30, jul: 25, aug: 30, sep: 25, oct: 25, nov: 20, dec: 10}
 
 "Red Knot":
   local_name: Knot
-  min_count: {jan: 25, feb: 10, mar: 10, apr: 5, may: 1, jun: 1, jul: 5, aug: 5, sep: 15, oct: 25, nov: 20, dec: 20}
+  min_count: {jan: 10, feb: 10, mar: 10, apr: 5, may: 1, jun: 1, jul: 5, aug: 5, sep: 15, oct: 25, nov: 20, dec: 10}
 
 "Ruff":
   rarity: medium
@@ -294,7 +294,7 @@
   rarity: medium
 
 "Sanderling":
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 10, sep: 10, oct: 10, nov: 5, dec: 5}
+  min_count: {jan: 5, feb: 10, mar: 10, apr: 1, may: 1, jun: 1, jul: 1, aug: 10, sep: 10, oct: 10, nov: 5, dec: 5}
 
 "Dunlin":
   min_count: {jan: 50, feb: 50, mar: 50, apr: 20, may: 15, jun: 15, jul: 20, aug: 30, sep: 50, oct: 50, nov: 50, dec: 50}
@@ -333,7 +333,7 @@
   rarity: high
 
 "Razorbill":
-  min_count: {jan: 1, feb: 1, mar: 10, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 50, oct: 25, nov: 5, dec: 5}
+  min_count: {jan: 1, feb: 1, mar: 10, apr: 50, may: 50, jun: 50, jul: 50, aug: 50, sep: 50, oct: 25, nov: 5, dec: 1}
 
 "Dovekie":
   local_name: Little Auk
@@ -354,7 +354,7 @@
   rarity: medium
 
 "Common Gull":
-  min_count: {jan: 100, feb: 50, mar: 50, apr: 50, may: 100, jun: 100, jul: 50, aug: 50, sep: 75, oct: 100, nov: 100, dec: 100}
+  min_count: {jan: 50, feb: 50, mar: 50, apr: 50, may: 100, jun: 100, jul: 50, aug: 50, sep: 75, oct: 100, nov: 100, dec: 50}
 
 "Ring-billed Gull":
   rarity: high
@@ -367,10 +367,10 @@
 
 "European Herring Gull":
   local_name: Herring Gull
-  min_count: {jan: 200, feb: 150, mar: 150, apr: 200, may: 200, jun: 200, jul: 150, aug: 150, sep: 175, oct: 200, nov: 200, dec: 200}
+  min_count: {jan: 150, feb: 150, mar: 150, apr: 200, may: 200, jun: 200, jul: 150, aug: 150, sep: 175, oct: 200, nov: 200, dec: 150}
 
 "Great Black-backed Gull":
-  min_count: {jan: 15, feb: 10, mar: 10, apr: 15, may: 15, jun: 15, jul: 15, aug: 20, sep: 25, oct: 25, nov: 15, dec: 15}
+  min_count: {jan: 10, feb: 10, mar: 10, apr: 15, may: 15, jun: 15, jul: 15, aug: 20, sep: 25, oct: 25, nov: 15, dec: 10}
 
 "Glaucous Gull":
   rarity: high
@@ -421,7 +421,7 @@
 
 "Red-throated Loon":
   local_name: Red-throated Diver
-  min_count: {jan: 5, feb: 3, mar: 3, apr: 3, may: 1, jun: 1, jul: 1, aug: 1, sep: 3, oct: 3, nov: 3, dec: 3}
+  min_count: {jan: 3, feb: 3, mar: 3, apr: 3, may: 1, jun: 1, jul: 1, aug: 1, sep: 3, oct: 3, nov: 3, dec: 3}
 
 "Arctic Loon":
   local_name: Black-throated Diver
@@ -477,7 +477,7 @@
 
 "Gray Heron":
   local_name: Grey Heron
-  min_count: {jan: 10, feb: 10, mar: 10, apr: 10, may: 10, jun: 10, jul: 10, aug: 10, sep: 10, oct: 10, nov: 5, dec: 5}
+  min_count: {jan: 5, feb: 10, mar: 10, apr: 10, may: 10, jun: 10, jul: 10, aug: 10, sep: 10, oct: 10, nov: 5, dec: 5}
 
 "Glossy Ibis":
   rarity: high
@@ -715,7 +715,7 @@
   min_count: {jan: 10, feb: 7, mar: 7, apr: 7, may: 10, jun: 10, jul: 7, aug: 7, sep: 10, oct: 10, nov: 5, dec: 5}
 
 "Redwing":
-  min_count: {jan: 50, feb: 40, mar: 30, apr: 10, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 2, nov: 25, dec: 50}
+  min_count: {jan: 25, feb: 40, mar: 30, apr: 10, may: 1, jun: 1, jul: 1, aug: 1, sep: 1, oct: 2, nov: 25, dec: 25}
 
 "Eurasian Blackbird":
   local_name: Blackbird
@@ -817,7 +817,7 @@
 
 "Eurasian Linnet":
   local_name: Linnet
-  min_count: {jan: 20, feb: 20, mar: 20, apr: 30, may: 20, jun: 20, jul: 20, aug: 20, sep: 25, oct: 25, nov: 25, dec: 25}
+  min_count: {jan: 20, feb: 20, mar: 20, apr: 30, may: 20, jun: 20, jul: 20, aug: 20, sep: 25, oct: 25, nov: 25, dec: 20}
 
 "Redpoll":
   min_count: {jan: 10, feb: 5, mar: 5, apr: 5, may: 10, jun: 5, jul: 2, aug: 2, sep: 5, oct: 10, nov: 10, dec: 10}
@@ -832,7 +832,7 @@
 
 "Eurasian Siskin":
   local_name: Siskin
-  min_count: {jan: 20, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 15, aug: 15, sep: 35, oct: 25, nov: 15, dec: 15}
+  min_count: {jan: 15, feb: 15, mar: 15, apr: 15, may: 15, jun: 15, jul: 15, aug: 15, sep: 35, oct: 25, nov: 15, dec: 15}
 
 "Snow Bunting":
   rarity: medium
