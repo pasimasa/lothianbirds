@@ -338,6 +338,7 @@ def build_html(
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-8QKTPZBJK7"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ccb6f086ad0540e39e60088fe8ac6ea2"}'></script><!-- End Cloudflare Web Analytics -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){{dataLayer.push(arguments);}}
