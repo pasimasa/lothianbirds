@@ -316,7 +316,7 @@ def get_recent_checklists():
                 checklists = response.json()
             except (requests.RequestException, ValueError) as e:
                 print(f"Error fetching data for {region} on {date}: {e}")
-                continue
+                raise
             df = pd.DataFrame.from_records(checklists) 
             checklist_list.append(df)
 
